@@ -1,5 +1,10 @@
 # 🎲 Tambola Ticket Generator
 
+[![Live Demo](https://img.shields.io/badge/Live%20Demo-GitHub%20Pages-blue?style=for-the-badge)](https://vignan2659.github.io/Tambola-Game/)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=for-the-badge)](LICENSE)
+
+> **Try it live:** [https://vignan2659.github.io/Tambola-Game/](https://vignan2659.github.io/Tambola-Game/)
+
 A browser-based **Tambola (Housie) Ticket Generator and Number Caller** built with vanilla HTML, CSS, and JavaScript. The application generates valid Tambola tickets following standard rules — each ticket is a 3×9 grid with exactly 5 numbers per row distributed across defined column ranges (1–10, 11–20, …, 81–90). It also includes an automated number caller with voice announcement using the Web Speech API, making it suitable for hosting Tambola game sessions directly from a browser.
 
 ---
@@ -36,6 +41,8 @@ A browser-based **Tambola (Housie) Ticket Generator and Number Caller** built wi
 Tambola-Game/
 │
 ├── index.html        # Single-page application (HTML + CSS + JS)
+├── package.json      # npm metadata and serve script
+├── LICENSE           # MIT License
 ├── .gitignore        # Git ignore rules
 └── README.md         # Project documentation
 ```
@@ -89,6 +96,10 @@ No installation or build tools required. This is a **zero-dependency** static we
 
    Or use a local server (optional):
    ```bash
+   # Using npm (requires Node.js)
+   npm start
+
+   # Or using Python
    python -m http.server 8000
    # Visit http://localhost:8000
    ```
@@ -118,11 +129,13 @@ The number caller announces each drawn number aloud and displays it on screen at
 
 ## Repository Structure
 
-| File         | Description                                                                 |
-|--------------|-----------------------------------------------------------------------------|
-| `index.html` | Complete single-page application containing HTML structure, CSS styles, and JavaScript logic |
-| `.gitignore` | Specifies files and directories to exclude from version control             |
-| `README.md`  | Project documentation and usage guide                                       |
+| File           | Description                                                                 |
+|----------------|-----------------------------------------------------------------------------|
+| `index.html`   | Complete single-page application containing HTML structure, CSS styles, and JavaScript logic |
+| `package.json` | Project metadata and npm serve script for local development                 |
+| `LICENSE`      | MIT License                                                                 |
+| `.gitignore`   | Specifies files and directories to exclude from version control             |
+| `README.md`    | Project documentation and usage guide                                       |
 
 ---
 
@@ -137,4 +150,4 @@ The number caller announces each drawn number aloud and displays it on screen at
 
 ## License
 
-This project is developed for academic purposes.
+This project is licensed under the [MIT License](LICENSE).

@@ -1,0 +1,19 @@
+{
+  "name": "tambola-game",
+  "version": "1.0.0",
+  "description": "Browser-based Tambola (Housie) Ticket Generator and Number Caller",
+  "main": "index.html",
+  "scripts": {
+    "serve": "npx serve .",
+    "start": "npx serve ."
+  },
+  "keywords": [
+    "tambola",
+    "housie",
+    "ticket-generator",
+    "number-caller",
+    "browser-game"
+  ],
+  "author": "Vignan Karthikeya",
+  "license": "MIT"
+}
